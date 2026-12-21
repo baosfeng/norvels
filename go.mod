@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/PuerkitoBio/goquery v1.13.0
-	github.com/antchfx/htmlquery v1.3.7
+	github.com/antchfx/htmlquery v1.4.0
 	github.com/cucumber/godog v0.16.0
 	github.com/dop251/goja v0.0.0-20261105002551-2413f2132ac8
 	github.com/klauspost/compress v1.20.4
@@ -15,7 +15,7 @@ require (
 
 require (
 	github.com/andybalholm/cascadia v1.3.5 // indirect
-	github.com/antchfx/xpath v1.3.9 // indirect
+	github.com/antchfx/xpath v1.4.0 // indirect
 	github.com/cucumber/gherkin/go/v42 v42.0.1 // indirect
 	github.com/cucumber/messages/go/v34 v34.2.1 // indirect
 	github.com/dlclark/regexp2/v2 v2.12.0 // indirect
